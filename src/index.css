@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+html {
+  @apply h-full;
+}
+
+body {
+  @apply flex flex-col min-h-screen h-full bg-gradient-to-r from-slate-900 to-slate-700 text-white;
+}
+
+#root {
+  @apply flex flex-col min-h-screen h-full;
+}
+
+header {
+  @apply bg-black/60 backdrop-blur-md text-white font-bold px-6 py-4 flex justify-between items-center;
+}
+
+main {
+  @apply flex-1 min-h-0 overflow-y-auto p-4;
+}
+
+footer {
+  @apply bg-black/60 text-white font-bold text-center py-3;
+}
